@@ -1,0 +1,8 @@
+# Format:
+# Name|Country|PassportNo|PassportExpYear|HasPermit|PermitNo|PermitPurpose|PermitExpYear
+Jānis Bērziņš|LVA|LV-1042|2029|0|-|NONE|0
+Jonas Varga|ORB|P-4412|2028|1|V-9001|TOURISM|2027
+Māra Kalniņa|KRA|KR-7781|2028|1|V-3102|WORK|2028
+Liam Vance|GBR|GB-5520|2024|1|V-2210|TRANSIT|2027
+Broken Row Missing Fields|ORB|P-1000|2027|1
+Bad Expiry Row|FRA|FR-8812|not_a_year|1|V-4001|WORK|2028
